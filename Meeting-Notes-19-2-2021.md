@@ -17,5 +17,5 @@ Todo:
 
 
 Blocker:
-- Overlapping the components on the screen instead of loading them side-by-side
+- Overlapping the components on the screen instead of loading them side-by-side => https://snack.expo.io/7rWpMBU5E created for solving 1st blocker
 - Finding first picture in the view to extract the date from it
