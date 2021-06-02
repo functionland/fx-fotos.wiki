@@ -1,4 +1,4 @@
-The following announcement was published on [reddit](https://www.reddit.com/r/selfhosted/comments/npjxwo/google_photos_alternative_open_source/):
+The following announcement was published on [reddit](https://www.reddit.com/r/selfhosted/comments/npjxwo/google_photos_alternative_open_source/) on 1st June 2021:
 
 ## Google Photos alternative [Open Source]
 
