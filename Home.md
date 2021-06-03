@@ -1,6 +1,2 @@
 Welcome to "BOX" Photos wiki!
-Here we put the following:
-
-1- Meeting notes
-
-2- Announcements
+Here you cn find documentations for the BOX Photos application
